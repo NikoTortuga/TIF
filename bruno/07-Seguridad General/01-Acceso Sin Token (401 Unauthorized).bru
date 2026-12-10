@@ -1,0 +1,11 @@
+meta {
+  name: 01-Acceso Sin Token (401 Unauthorized)
+  type: http
+  seq: 1
+}
+
+get {
+  url: {{baseUrl}}/api/mascotas
+  body: none
+  auth: none
+}

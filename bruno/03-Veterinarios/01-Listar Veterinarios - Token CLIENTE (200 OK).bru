@@ -1,0 +1,15 @@
+meta {
+  name: 01-Listar Veterinarios - Token CLIENTE (200 OK)
+  type: http
+  seq: 1
+}
+
+get {
+  url: {{baseUrl}}/api/veterinarios
+  body: none
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token_cliente}}
+}

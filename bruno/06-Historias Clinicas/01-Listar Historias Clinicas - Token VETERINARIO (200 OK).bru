@@ -1,0 +1,15 @@
+meta {
+  name: 01-Listar Historias Clinicas - Token VETERINARIO (200 OK)
+  type: http
+  seq: 1
+}
+
+get {
+  url: {{baseUrl}}/api/historias-clinicas
+  body: none
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token_veterinario}}
+}

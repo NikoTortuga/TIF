@@ -1,0 +1,15 @@
+meta {
+  name: 05-Eliminar Veterinario - Token ADMIN (204 No Content)
+  type: http
+  seq: 5
+}
+
+delete {
+  url: {{baseUrl}}/api/veterinarios/3
+  body: none
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token_admin}}
+}

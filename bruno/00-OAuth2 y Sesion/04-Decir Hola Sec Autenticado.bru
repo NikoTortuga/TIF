@@ -1,0 +1,17 @@
+meta {
+  name: 04-Decir Hola Sec Autenticado
+  type: http
+  seq: 4
+}
+
+get {
+  url: {{baseUrl}}/decirholasec
+  body: none
+  auth: none
+}
+
+tests {
+  test("Acceso autenticado exitoso (200 OK)", function() {
+    expect(res.status).to.equal(200);
+  });
+}

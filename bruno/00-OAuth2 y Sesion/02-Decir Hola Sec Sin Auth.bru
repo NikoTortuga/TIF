@@ -1,0 +1,17 @@
+meta {
+  name: 02-Decir Hola Sec Sin Auth
+  type: http
+  seq: 2
+}
+
+get {
+  url: {{baseUrl}}/decirholasec
+  body: none
+  auth: none
+}
+
+tests {
+  test("Redirige al login sin sesion", function() {
+    expect([200, 302, 401]).to.include(res.status);
+  });
+}

@@ -1,0 +1,45 @@
+:root {
+    --vet-primary: #0f766e;
+    --vet-primary-dark: #115e59;
+    --vet-accent: #14b8a6;
+}
+
+body {
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    min-height: 100vh;
+}
+
+.vet-navbar {
+    background: linear-gradient(135deg, var(--vet-primary-dark), var(--vet-primary));
+}
+
+.vet-card-header {
+    background: linear-gradient(135deg, var(--vet-primary-dark), var(--vet-primary));
+}
+
+.nav-tabs .nav-link {
+    color: #475569;
+    font-weight: 600;
+}
+
+.nav-tabs .nav-link.active {
+    color: var(--vet-primary-dark);
+    border-bottom: 3px solid var(--vet-primary);
+}
+
+.table th {
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+    color: #475569;
+}
+
+.jwt-box {
+    word-break: break-all;
+    font-family: monospace;
+    font-size: 0.82rem;
+    background: #f1f5f9;
+    padding: 0.75rem;
+    border-radius: 0.5rem;
+    border: 1px solid #cbd5e1;
+}

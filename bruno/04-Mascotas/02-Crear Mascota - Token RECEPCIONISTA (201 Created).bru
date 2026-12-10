@@ -1,0 +1,26 @@
+meta {
+  name: 02-Crear Mascota - Token RECEPCIONISTA (201 Created)
+  type: http
+  seq: 2
+}
+
+post {
+  url: {{baseUrl}}/api/mascotas
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token_recepcionista}}
+}
+
+body:json {
+  {
+    "nombre": "Rocky",
+    "especie": "Perro",
+    "raza": "Bulldog Frances",
+    "fechaNacimiento": "2023-03-15",
+    "duenoNombre": "Martina Sosa",
+    "duenoTelefono": "11-6666-3333"
+  }
+}

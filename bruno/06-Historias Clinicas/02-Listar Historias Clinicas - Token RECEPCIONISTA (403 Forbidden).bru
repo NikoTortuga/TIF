@@ -1,0 +1,15 @@
+meta {
+  name: 02-Listar Historias Clinicas - Token RECEPCIONISTA (403 Forbidden)
+  type: http
+  seq: 2
+}
+
+get {
+  url: {{baseUrl}}/api/historias-clinicas
+  body: none
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token_recepcionista}}
+}

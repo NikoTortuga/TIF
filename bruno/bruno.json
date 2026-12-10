@@ -1,0 +1,9 @@
+{
+  "version": "1",
+  "name": "TIF - Veterinaria (JWT + OAuth2)",
+  "type": "collection",
+  "ignore": [
+    "node_modules",
+    ".git"
+  ]
+}

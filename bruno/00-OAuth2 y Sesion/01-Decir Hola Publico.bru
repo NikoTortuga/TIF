@@ -1,0 +1,17 @@
+meta {
+  name: 01-Decir Hola Publico
+  type: http
+  seq: 1
+}
+
+get {
+  url: {{baseUrl}}/decirhola
+  body: none
+  auth: none
+}
+
+tests {
+  test("Endpoint publico responde 200 OK", function() {
+    expect(res.status).to.equal(200);
+  });
+}

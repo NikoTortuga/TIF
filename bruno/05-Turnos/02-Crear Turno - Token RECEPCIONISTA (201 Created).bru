@@ -1,0 +1,25 @@
+meta {
+  name: 02-Crear Turno - Token RECEPCIONISTA (201 Created)
+  type: http
+  seq: 2
+}
+
+post {
+  url: {{baseUrl}}/api/turnos
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token_recepcionista}}
+}
+
+body:json {
+  {
+    "estado": "PENDIENTE",
+    "fechaHora": "2026-12-20T11:30:00",
+    "motivoConsulta": "Control dermatologico",
+    "veterinarioId": 1,
+    "mascotaId": 1
+  }
+}

@@ -1,0 +1,22 @@
+meta {
+  name: 05-Actualizar Historia Clinica - Token VETERINARIO (200 OK)
+  type: http
+  seq: 5
+}
+
+put {
+  url: {{baseUrl}}/api/historias-clinicas/1
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token_veterinario}}
+}
+
+body:json {
+  {
+    "peso": 29.0,
+    "observaciones": "Control de seguimiento sin novedades."
+  }
+}

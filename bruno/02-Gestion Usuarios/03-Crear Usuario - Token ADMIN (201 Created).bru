@@ -1,0 +1,30 @@
+meta {
+  name: 03-Crear Usuario - Token ADMIN (201 Created)
+  type: http
+  seq: 3
+}
+
+post {
+  url: {{baseUrl}}/api/users
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token_admin}}
+}
+
+body:json {
+  {
+    "username": "nuevo.cliente",
+    "password": "1234",
+    "email": "nuevo@correo.com",
+    "enabled": true,
+    "accountNotExpired": true,
+    "accountNotLocked": true,
+    "credentialNotExpired": true,
+    "rolesList": [
+      { "id": 4 }
+    ]
+  }
+}

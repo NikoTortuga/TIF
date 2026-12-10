@@ -1,0 +1,26 @@
+meta {
+  name: 03-Crear Veterinario - Token ADMIN (201 Created)
+  type: http
+  seq: 3
+}
+
+post {
+  url: {{baseUrl}}/api/veterinarios
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token_admin}}
+}
+
+body:json {
+  {
+    "nombre": "Sofia",
+    "apellido": "Rojas",
+    "matricula": "MP-1003",
+    "especialidad": "Dermatologia",
+    "telefono": "11-4500-1003",
+    "activo": true
+  }
+}

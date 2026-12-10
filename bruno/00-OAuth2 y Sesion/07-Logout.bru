@@ -1,0 +1,17 @@
+meta {
+  name: 07-Logout
+  type: http
+  seq: 7
+}
+
+post {
+  url: {{baseUrl}}/logout
+  body: none
+  auth: none
+}
+
+tests {
+  test("Cierre de sesion exitoso", function() {
+    expect([200, 204, 302]).to.include(res.status);
+  });
+}

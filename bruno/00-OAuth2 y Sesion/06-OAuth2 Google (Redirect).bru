@@ -1,0 +1,17 @@
+meta {
+  name: 06-OAuth2 Google (Redirect)
+  type: http
+  seq: 6
+}
+
+get {
+  url: {{baseUrl}}/oauth2/authorization/google
+  body: none
+  auth: none
+}
+
+tests {
+  test("Redireccion hacia Google OAuth2", function() {
+    expect([200, 302]).to.include(res.status);
+  });
+}

@@ -1,0 +1,22 @@
+meta {
+  name: 03-Editar Turno Propio - Token VETERINARIO Carlos (200 OK)
+  type: http
+  seq: 3
+}
+
+put {
+  url: {{baseUrl}}/api/turnos/1
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token_veterinario}}
+}
+
+body:json {
+  {
+    "estado": "ATENDIDO",
+    "motivoConsulta": "Vacunacion anual aplicada sin complicaciones"
+  }
+}

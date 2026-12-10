@@ -1,0 +1,15 @@
+meta {
+  name: 03-Listar Historias Clinicas - Token CLIENTE (403 Forbidden)
+  type: http
+  seq: 3
+}
+
+get {
+  url: {{baseUrl}}/api/historias-clinicas
+  body: none
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token_cliente}}
+}

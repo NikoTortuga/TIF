@@ -1,0 +1,22 @@
+meta {
+  name: 03-Login Formulario
+  type: http
+  seq: 3
+}
+
+post {
+  url: {{baseUrl}}/login
+  body: form-urlencoded
+  auth: none
+}
+
+body:form-urlencoded {
+  username: {{username}}
+  password: {{password}}
+}
+
+tests {
+  test("Autenticacion exitosa (200 OK o 302 Redirect)", function() {
+    expect([200, 302]).to.include(res.status);
+  });
+}

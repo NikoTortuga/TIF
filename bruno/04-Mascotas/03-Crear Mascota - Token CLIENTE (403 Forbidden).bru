@@ -1,0 +1,26 @@
+meta {
+  name: 03-Crear Mascota - Token CLIENTE (403 Forbidden)
+  type: http
+  seq: 3
+}
+
+post {
+  url: {{baseUrl}}/api/mascotas
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token_cliente}}
+}
+
+body:json {
+  {
+    "nombre": "Toby",
+    "especie": "Perro",
+    "raza": "Caniche",
+    "fechaNacimiento": "2022-01-10",
+    "duenoNombre": "Ana Diaz",
+    "duenoTelefono": "11-5555-1111"
+  }
+}

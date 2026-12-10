@@ -1,0 +1,22 @@
+meta {
+  name: 04-Editar Turno Ajeno - Token VETERINARIO Carlos (403 Forbidden)
+  type: http
+  seq: 4
+}
+
+put {
+  url: {{baseUrl}}/api/turnos/2
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token_veterinario}}
+}
+
+body:json {
+  {
+    "estado": "CANCELADO",
+    "motivoConsulta": "Intento de editar turno asignado a Maria"
+  }
+}

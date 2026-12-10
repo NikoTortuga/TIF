@@ -1,0 +1,15 @@
+meta {
+  name: 02-Listar Veterinarios Activos - Token VETERINARIO (200 OK)
+  type: http
+  seq: 2
+}
+
+get {
+  url: {{baseUrl}}/api/veterinarios/activos
+  body: none
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token_veterinario}}
+}

@@ -1,0 +1,26 @@
+meta {
+  name: 04-Crear Usuario - Token VETERINARIO (403 Forbidden)
+  type: http
+  seq: 4
+}
+
+post {
+  url: {{baseUrl}}/api/users
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token_veterinario}}
+}
+
+body:json {
+  {
+    "username": "intento.fallido",
+    "password": "1234",
+    "enabled": true,
+    "accountNotExpired": true,
+    "accountNotLocked": true,
+    "credentialNotExpired": true
+  }
+}

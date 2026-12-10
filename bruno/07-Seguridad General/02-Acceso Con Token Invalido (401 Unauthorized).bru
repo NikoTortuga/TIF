@@ -1,0 +1,15 @@
+meta {
+  name: 02-Acceso Con Token Invalido (401 Unauthorized)
+  type: http
+  seq: 2
+}
+
+get {
+  url: {{baseUrl}}/api/mascotas
+  body: none
+  auth: bearer
+}
+
+auth:bearer {
+  token: token_invalido_manipulado_12345
+}

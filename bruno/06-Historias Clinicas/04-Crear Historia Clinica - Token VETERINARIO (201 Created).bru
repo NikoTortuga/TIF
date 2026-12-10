@@ -1,0 +1,25 @@
+meta {
+  name: 04-Crear Historia Clinica - Token VETERINARIO (201 Created)
+  type: http
+  seq: 4
+}
+
+post {
+  url: {{baseUrl}}/api/historias-clinicas
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token_veterinario}}
+}
+
+body:json {
+  {
+    "alergias": "Polen estacional",
+    "peso": 29.1,
+    "vacunas": "Antirrabica, Quintuple, Tos de las perreras",
+    "observaciones": "Peso estable. Se indica refuerzo anual.",
+    "mascotaId": 1
+  }
+}

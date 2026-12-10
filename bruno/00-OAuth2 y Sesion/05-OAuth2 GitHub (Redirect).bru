@@ -1,0 +1,17 @@
+meta {
+  name: 05-OAuth2 GitHub (Redirect)
+  type: http
+  seq: 5
+}
+
+get {
+  url: {{baseUrl}}/oauth2/authorization/github
+  body: none
+  auth: none
+}
+
+tests {
+  test("Redireccion hacia GitHub OAuth2", function() {
+    expect([200, 302]).to.include(res.status);
+  });
+}

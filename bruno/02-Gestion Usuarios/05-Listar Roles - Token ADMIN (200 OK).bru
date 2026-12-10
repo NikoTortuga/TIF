@@ -1,0 +1,15 @@
+meta {
+  name: 05-Listar Roles - Token ADMIN (200 OK)
+  type: http
+  seq: 5
+}
+
+get {
+  url: {{baseUrl}}/api/roles
+  body: none
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token_admin}}
+}

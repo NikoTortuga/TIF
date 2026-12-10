@@ -1,0 +1,29 @@
+meta {
+  name: 04-Login CLIENTE Ana (Obtener Token)
+  type: http
+  seq: 4
+}
+
+post {
+  url: {{baseUrl}}/auth/login
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+    "username": "cliente.ana",
+    "password": "1234"
+  }
+}
+
+vars:post-response {
+  token_cliente: res.body.jwt
+}
+
+tests {
+  test("Login CLIENTE exitoso (200 OK)", function() {
+    expect(res.status).to.equal(200);
+    expect(res.body.jwt).to.be.a("string");
+  });
+}
