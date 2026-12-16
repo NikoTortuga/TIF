@@ -7,6 +7,12 @@
 body {
     font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
     min-height: 100vh;
+    background-color: #f8fafc;
+    background-image: url('/img/fondo-vet.png');
+    background-repeat: repeat;
+    background-position: top left;
+    background-size: 320px auto;
+    background-attachment: fixed;
 }
 
 .vet-navbar {
